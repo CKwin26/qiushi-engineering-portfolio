@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Recycling operators need to see how much material is moving along a conveyor and whether its mix is changing. A camera feed leaves that interpretation to the operator. Our objective was to estimate belt loading and material mix from video, with a display that lets operators check those estimates against the footage.">
+  <meta name="theme-color" content="#16231d">
+  <title>Vision for high-speed conveyors | Qiushi Wang</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../study.css">
+</head>
+<body class="study-page">
+  <a class="skip" href="#study">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="wordmark" href="../index.html" aria-label="Qiushi Wang home"><span class="monogram" aria-hidden="true">QW</span> Qiushi Wang</a>
+      <nav aria-label="Main navigation">
+        <a href="../index.html#work">All projects</a>
+        <a class="nav-resume" href="../assets/Qiushi_Wang_Resume.pdf">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="study">
+    <article>
+      <header class="study-hero">
+        <div class="shell study-hero-inner">
+          <p class="eyebrow">Phoenix team prototype</p>
+          <h1>Vision for high-speed conveyors</h1>
+          <div class="study-intro-grid">
+            <section id="introduction" aria-labelledby="intro-label">
+              <h2 id="intro-label">Introduction</h2>
+              <p>Recycling operators need to see how much material is moving along a conveyor and whether its mix is changing. A camera feed leaves that interpretation to the operator. Our objective was to estimate belt loading and material mix from video, with a display that lets operators check those estimates against the footage.</p>
+            </section>
+            <dl class="study-role">
+              <dt>My role</dt>
+              <dd>Computer vision contributor</dd>
+              <dt>My focus</dt>
+              <dd>Perception and monitoring pipeline</dd>
+            </dl>
+          </div>
+        </div>
+      </header>
+      <div class="shell">
+        <nav class="study-jump" aria-label="Case study sections">
+          <a href="#introduction">Introduction</a>
+          <a href="#design">Design</a>
+          <a href="#evaluation">Evaluation</a>
+          <a href="#conclusion">Conclusion</a>
+        </nav>
+        <div class="study-grid">
+          <div class="study-body">
+            <section id="design" aria-labelledby="design-label">
+              <h2 id="design-label">Design</h2>
+              <p>Loading and material classification require different kinds of evidence. I contributed to the perception and monitoring pipeline, which used a foreground mask and its occupied area to estimate loading. The team used YOLOv8 segmentation to estimate the class and outline of individual objects.</p>
+<p>The dashboard brought both branches together. Operators could compare the estimates with the source frame and inspect whether a mask followed the visible material.</p>
+            </section>
+            <section id="evaluation" aria-labelledby="evaluation-label">
+              <h2 id="evaluation-label">Evaluation</h2>
+              <p>We reviewed prototype outputs under uneven lighting, motion blur, and partial occlusion. We checked whether the foreground contours followed visible objects and whether the masks separated neighboring pieces. Glare fragmented some masks, distorting the contours used to estimate loading. Overlapping pieces sometimes merged or produced uncertain class estimates.</p>
+<p>These qualitative checks identified failure modes for a later test of classification accuracy and performance on an operating line.</p>
+            </section>
+            <section id="conclusion" aria-labelledby="conclusion-label">
+              <h2 id="conclusion-label">Conclusion</h2>
+              <p>The prototype brings the video, loading estimate, and material mix into one view. A follow-up test would use labeled footage across belt speeds, lighting conditions, and levels of overlap to measure when operators can rely on each estimate.</p>
+            </section>
+          </div>
+          <figure class="study-figure">
+            <a class="study-image" href="../assets/phoenix.png" target="_blank" rel="noopener" aria-label="Open the full project image">
+              <img src="../assets/phoenix.png" alt="Prototype dashboard with a conveyor frame, detection overlay, and chart of recent estimated material ratios" width="1071" height="1085">
+            </a>
+            <figcaption>The prototype dashboard displays the source frame beside a labeled detection overlay. The line chart summarizes recent estimated material ratios from those detections.</figcaption>
+          </figure>
+        </div>
+        <div class="study-bottom">
+          <a class="button ink" href="../index.html#work">All projects</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <div><p class="eyebrow">Contact</p><p class="footer-name">Qiushi Wang</p></div>
+      <div class="footer-links"><a href="mailto:qiushiwa@andrew.cmu.edu">Email</a><a href="https://www.linkedin.com/in/qwrpi/">LinkedIn</a></div>
+    </div>
+  </footer>
+</body>
+</html>
