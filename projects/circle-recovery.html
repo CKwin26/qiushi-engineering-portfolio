@@ -1,95 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Manufacturing and maintenance teams often have to retrace older engineering drawings before they can reuse them in CAD. Our objective at Carnegie Mellon’s CERLAB was to recover a circle’s center and radius from a raster drawing, even when nearby text, dimension lines, or broken strokes interrupted the outline.">
-  <meta name="theme-color" content="#16231d">
-  <title>Recovering circles from scanned drawings | Qiushi Wang</title>
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../study.css">
-</head>
-<body class="study-page">
-  <a class="skip" href="#study">Skip to content</a>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="wordmark" href="../index.html" aria-label="Qiushi Wang home"><span class="monogram" aria-hidden="true">QW</span> Qiushi Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="../index.html#work">All projects</a>
-        <a class="nav-resume" href="../assets/Qiushi_Wang_Resume.pdf">Résumé</a>
-      </nav>
-    </div>
-  </header>
-  <main id="study">
-    <article>
-      <header class="study-hero">
-        <div class="shell study-hero-inner">
-          <p class="eyebrow">CMU CERLAB research</p>
-          <h1>Recovering circles from scanned drawings</h1>
-          <div class="study-intro-grid">
-            <section id="introduction" aria-labelledby="intro-label">
-              <h2 id="intro-label">Introduction</h2>
-              <p>Manufacturing and maintenance teams often have to retrace older engineering drawings before they can reuse them in CAD. Our objective at Carnegie Mellon’s CERLAB was to recover a circle’s center and radius from a raster drawing, even when nearby text, dimension lines, or broken strokes interrupted the outline.</p>
-            </section>
-            <dl class="study-role">
-              <dt>My role</dt>
-              <dd>Graduate researcher</dd>
-              <dt>My focus</dt>
-              <dd>Candidate generation, verification, and benchmarking</dd>
-            </dl>
-          </div>
-        </div>
-      </header>
-      <div class="shell">
-        <nav class="study-jump" aria-label="Case study sections">
-          <a href="#introduction">Introduction</a>
-          <a href="#methods">Methods</a>
-          <a href="#results">Results</a>
-          <a href="#discussion">Discussion</a>
-        </nav>
-        <div class="study-grid">
-          <div class="study-body">
-            <section id="methods" aria-labelledby="methods-label">
-              <h2 id="methods-label">Methods</h2>
-              <p>A broken outline can support several plausible circles, so we separated proposing circles from verifying them. I implemented four-point sampling and grouped proposals with similar centers and radii. I compared a random-forest reranker using geometric features with fixed rules and contributed to a verifier that also looks at the surrounding image.</p>
-<p>We matched detections to labeled circles one to one, using the same center and radius tolerances across methods.</p>
-            </section>
-            <section id="results" aria-labelledby="results-label">
-              <h2 id="results-label">Results</h2>
-              <p>The verifier using image evidence had the highest F1 on 150 test pages. F1 combines precision and recall. The image verifier and the random-forest reranker used the same proposal pool, so their scores show how verification affected the result under this setup.</p>
-<table class="study-table">
-  <caption>F1 on 150 drawing pages</caption>
-  <thead><tr><th scope="col">Method</th><th scope="col">F1</th></tr></thead>
-  <tbody><tr><th scope="row">Hough transform</th><td>0.49</td></tr>
-<tr><th scope="row">Geometry-based random forest</th><td>0.73</td></tr>
-<tr><th scope="row">Verifier using image and geometry</th><td>0.77</td></tr></tbody>
-</table>
-            </section>
-            <section id="discussion" aria-labelledby="discussion-label">
-              <h2 id="discussion-label">Discussion</h2>
-              <p>Candidate generation was a larger bottleneck on a separate set of 30 external drawings. Even with a variant designed for large circles, at most 68 of 114 unique labeled circles matched a unique proposal. Better sampling for large or incomplete circles would give the verifier more true circles to choose from on unfamiliar drawings.</p>
-            </section>
-          </div>
-          <figure class="study-figure">
-            <a class="study-image" href="../assets/circle-recovery.png" target="_blank" rel="noopener" aria-label="Open the full project image">
-              <img src="../assets/circle-recovery.png" alt="One drawing detail shown as a raster crop, a line skeleton, and a proposed circle" width="1500" height="660">
-            </a>
-            <figcaption>Three views of the same drawing detail show why a skeleton alone can leave the circle ambiguous. The fitted circle makes one geometric interpretation explicit.</figcaption>
-          </figure>
-        </div>
-        <div class="study-bottom">
-          <a class="button ink" href="../index.html#work">All projects</a>
-          <a class="study-next" href="labro.html"><span>Next project</span>Cell counting for lab workflows</a>
-        </div>
-      </div>
-    </article>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-layout">
-      <div><p class="eyebrow">Contact</p><p class="footer-name">Qiushi Wang</p></div>
-      <div class="footer-links"><a href="mailto:qiushiwa@andrew.cmu.edu">Email</a><a href="https://www.linkedin.com/in/qwrpi/">LinkedIn</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A comparison of three ways to identify circles where drawing lines break or overlap."><meta name="theme-color" content="#112c3a"><title>Circle recovery from engineering drawings | Qiushi Wang</title>
+<link rel="icon" href="../assets/fieldmark.svg" type="image/svg+xml"><link rel="stylesheet" href="../fieldnotes.css"></head>
+<body id="top"><a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="../index.html" aria-label="Qiushi Wang, home"><span class="mark" aria-hidden="true">Q</span> Qiushi Wang</a>
+<nav class="nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../assets/Qiushi_Wang_Resume.pdf">Résumé<span aria-hidden="true"> ↗</span></a></nav></div></header>
+<main id="main"><div class="casetop wrap"><a class="breadcrumb" href="../index.html#work">← Selected work</a><div class="eyebrow">Study 02 / 04 &nbsp; · &nbsp; Engineering drawing interpretation</div><h1>Circle recovery from engineering drawings</h1><p class="dek">A comparison of three ways to identify circles where drawing lines break or overlap.</p></div>
+<div class="role"><div class="wrap"><span class="mini">My role</span><span>Graduate researcher, Carnegie Mellon CERLAB</span></div></div>
+<div class="casebody wrap"><article class="copy" aria-label="Project description"><section id="introduction"><h2>Introduction</h2><p>An engineer rebuilding a CAD model from a paper drawing may have to retrace every hole by hand. I studied whether we could recover each circle’s center and radius when a dimension line crosses its edge or a scan breaks the outline.</p></section><section id="methods"><h2>Methods</h2><p>I implemented a four-point sampling method to propose circles, grouped similar proposals and compared rules with a random forest that scored the geometry. I also contributed to a verifier that examines the image around each proposal. We matched detections to labeled circles one to one, using the same center and radius tolerances for each method.</p></section><section id="results"><h2>Results</h2><p>On 150 annotated test pages, the image-based verifier reached an F1 score of 0.769. The geometry-only random forest scored 0.727 and the Hough transform scored 0.490. F1 balances how often a reported circle is correct with how many labeled circles the method finds.</p></section><section id="discussion"><h2>Discussion</h2><p>Image evidence helped distinguish plausible proposals from real circles. A separate check on 30 external drawings exposed a gap in sampling. Even a variant tuned for large circles proposed matches for only 68 of 114 labeled circles. A verifier cannot recover a circle it never sees, so I would improve sampling before retuning the verifier.</p></section></article><aside class="evidence" aria-label="Project evidence">
+<figure><a href="../assets/circle-recovery.png" aria-label="Open full-size project figure"><img src="../assets/circle-recovery.png" alt="A scanned drawing detail, its thin-line skeleton and a fitted circle shown side by side."></a><figcaption>The same detail at three stages. Crossing strokes remain ambiguous in the skeleton. The fitted circle shows the geometric interpretation being tested.</figcaption></figure>
+<div class="readout"><span class="eyebrow">From the evaluation</span><b>0.769 F1</b><p>Circle recovery on 150 test pages. On the same set, the geometry-only random forest scored 0.727 and the Hough transform scored 0.490.</p></div></aside></div>
+<div class="wrap"><nav class="next" aria-label="Case study navigation"><a href="../index.html#work">← All projects</a><a href="labro.html">Next study · Labro cell counter →</a></nav></div></main>
+<footer><div class="wrap"><span>Qiushi (Quincy) Wang</span><a href="mailto:quincy@labro.info">quincy@labro.info</a></div></footer></body></html>

@@ -1,173 +1,23 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Qiushi Wang's engineering portfolio. Six projects in machine vision, measurement, and product design.">
-  <meta name="theme-color" content="#16231d">
-  <title>Qiushi Wang | Engineering Portfolio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="portfolio.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="wordmark" href="#top" aria-label="Qiushi Wang home"><span class="monogram" aria-hidden="true">QW</span> Qiushi Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="assets/Qiushi_Wang_Resume.pdf" class="nav-resume">Résumé</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="shell hero-layout">
-        <div class="hero-copy">
-          <p class="eyebrow hero-kicker"><span></span> Engineering portfolio</p>
-          <h1 id="hero-title">Qiushi <em>(Quincy)</em><br>Wang<span class="period">.</span></h1>
-          <p class="hero-role">Mechanical engineer building vision systems for measurement and inspection.</p>
-          <p class="hero-affiliation">M.S. Research student · Carnegie Mellon University</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#work">Explore projects</a>
-            <a class="button ghost" href="assets/Qiushi_Wang_Resume.pdf">View résumé</a>
-          </div>
-        </div>
-        <figure class="hero-portrait">
-          <img src="assets/portrait.jpg" alt="Qiushi Wang in a dark suit and glasses" width="896" height="1088" fetchpriority="high">
-          <figcaption>Machine vision <span>·</span> Metrology <span>·</span> Engineering design</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="shell">
-        <div class="section-intro">
-          <div><p class="eyebrow">Selected work</p><h2 id="work-title">From image to<br class="wide-break"> measurement.</h2></div>
-          <p>Six projects show how I design prototypes, test them against real inputs, and communicate what the results can support.</p>
-        </div>
-        <div class="filter-bar" aria-label="Filter projects" hidden>
-          <div class="filter-buttons" role="group" aria-label="Project category">
-            <button type="button" data-filter="all" aria-pressed="true">All work</button>
-            <button type="button" data-filter="vision" aria-pressed="false">Machine vision</button>
-            <button type="button" data-filter="research" aria-pressed="false">Research</button>
-            <button type="button" data-filter="design" aria-pressed="false">Product design</button>
-          </div>
-          <p id="project-count" aria-live="polite">6 projects</p>
-        </div>
-
-        <div class="case-list">
-          <article class="case" id="part-measurement" data-category="vision design">
-            <figure class="case-media image-dark">
-              <a href="assets/part-measurement.png" target="_blank" rel="noopener" aria-label="Open the full part measurement overlay"><img src="assets/part-measurement.png" alt="Part geometry overlay showing an outline, datum references, and five fitted holes" loading="lazy" width="1280" height="900"></a>
-              <figcaption>Prototype overlay on a test part derived from the <a href="https://github.com/FreeCAD/FreeCAD-library">FreeCAD Parts Library</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</figcaption>
-            </figure>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">Industrial vision · Software lead</p>
-              <h3>Camera-based part measurement</h3>
-              <p>Give quality teams a way to check dimensions from an image and see which contours support each measurement.</p>
-              <a class="case-link" href="projects/part-measurement.html">Read case study<span class="sr-only">: Camera-based part measurement</span></a>
-            </div>
-          </article>
-
-          <article class="case" id="circle-recovery" data-category="vision research">
-            <figure class="case-media image-light">
-              <a href="assets/circle-recovery.png" target="_blank" rel="noopener" aria-label="Open the full geometry comparison"><img src="assets/circle-recovery.png" alt="Three panels comparing the original raster, a curve skeleton, and a recovered circle" loading="lazy" width="1500" height="660"></a>
-              <figcaption>Raster input, skeletonization, and a circle-aware hypothesis compared in a CMU CERLAB project figure.</figcaption>
-            </figure>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">CMU CERLAB · Graduate research</p>
-              <h3>Recovering circles from scanned drawings</h3>
-              <p>Recover editable geometry from line crossings, broken strokes, and partial arcs so older engineering drawings can support downstream CAD work.</p>
-              <a class="case-link" href="projects/circle-recovery.html">Read case study<span class="sr-only">: Recovering circles from scanned drawings</span></a>
-            </div>
-          </article>
-
-          <article class="case" id="labro" data-category="vision design">
-            <figure class="case-media image-dark">
-              <a href="assets/labro-counting.png" target="_blank" rel="noopener" aria-label="Open the full Labro counting examples"><img src="assets/labro-counting.png" alt="Four synthetic cell-counting test cases with detection overlays" loading="lazy" width="1040" height="1040"></a>
-              <figcaption>Four synthetic test cases from Labro’s cell-counting benchmark.</figcaption>
-            </figure>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">Labro · Founder &amp; CEO</p>
-              <h3>Cell counting for lab workflows</h3>
-              <p>Help lab staff spend less time counting cells by hand and make the resulting counts easier to review.</p>
-              <a class="case-link" href="projects/labro.html">Read case study<span class="sr-only">: Cell counting for lab workflows</span></a>
-            </div>
-          </article>
-
-          <article class="case" id="phoenix" data-category="vision design">
-            <figure class="case-media image-dark">
-              <a href="assets/phoenix.png" target="_blank" rel="noopener" aria-label="Open the full Phoenix project view"><img src="assets/phoenix.png" alt="Phoenix prototype showing conveyor imagery and visual monitoring outputs" loading="lazy" width="1071" height="1085"></a>
-              <figcaption>Team prototype monitoring movement and material on a conveyor.</figcaption>
-            </figure>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">Phoenix · Team vision prototype</p>
-              <h3>Vision for high-speed conveyors</h3>
-              <p>Help recycling operators see how material moves and where belt loading changes during operation.</p>
-              <a class="case-link" href="projects/phoenix.html">Read case study<span class="sr-only">: Vision for high-speed conveyors</span></a>
-            </div>
-          </article>
-
-          <article class="case" id="portasplit" data-category="design">
-            <div class="case-reference">
-              <p class="eyebrow">Product reference</p>
-              <a href="https://www.midea.com/uk/air-treatment/porta-split">Midea PortaSplit</a>
-              <p>Manufacturer’s product information and installation photos.</p>
-            </div>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">Midea · Structural design internship</p>
-              <h3>Packaging a portable split AC</h3>
-              <p>Explore how a compact outdoor unit can fit its fan and motor around the heat exchanger while preserving room for airflow.</p>
-              <details><summary>Read case study<span aria-hidden="true"></span></summary><div class="case-detail">
-                <h4>Context</h4><p>The outdoor assembly had limited room around its coil. A bracket that solves a fit problem can change airflow or make the assembly harder to service.</p>
-                <h4>My contribution</h4><p>I designed and supported structural components for the outdoor unit, contributed to hose design, and proposed combining the fan frame and motor bracket. I also helped improve the airflow test workflow.</p>
-                <h4>Evaluation</h4><p>I assessed the proposal against available space and the team’s airflow testing process. The design was a packaging proposal that would need airflow and assembly validation before adoption.</p>
-              </div></details>
-            </div>
-          </article>
-
-          <article class="case" id="mills-lab" data-category="research">
-            <figure class="case-media image-light">
-              <a href="assets/mills-lab.png" target="_blank" rel="noopener" aria-label="Open the full Mills Lab analysis plot"><img src="assets/mills-lab.png" alt="Analysis plot relating radius to angle around an experimental tumor model" loading="lazy" width="720" height="432"></a>
-              <figcaption>Example of the image-based radial analysis used at RPI’s Mills Lab.</figcaption>
-            </figure>
-            <div class="case-copy">
-              <p class="eyebrow case-meta">RPI Mills Lab · Undergraduate research</p>
-              <h3>Measuring deformation around a tumor model</h3>
-              <p>Give biomechanics researchers a way to compare deformation seen in microscope images with the behavior predicted by a mechanical model.</p>
-              <details><summary>Read case study<span aria-hidden="true"></span></summary><div class="case-detail">
-                <h4>Context</h4><p>Small image rotations or registration errors can look like deformation. To compare experiments with a model, the team first needed a consistent way to align images and track markers.</p>
-                <h4>My contribution</h4><p>I registered microscopy images, built an approach to select fluorescent particles with a manual fallback, and wrote Python and Abaqus scripts to compare observed displacements with simulations.</p>
-                <h4>Evaluation</h4><p>I compared measured and simulated displacement patterns and investigated sensitivity to alignment. Excessive registration can erase genuine motion, so alignment quality matters when interpreting the comparison.</p>
-              </div></details>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="shell about-layout">
-        <div><p class="eyebrow">About</p><h2 id="about-title">Engineering that holds up in use.</h2></div>
-        <div class="about-copy">
-          <p>I’m Qiushi Wang, a mechanical engineering M.S. research student at Carnegie Mellon University and the founder of Labro. I work across optics, geometry, software, and physical prototypes. My research at CERLAB focuses on recovering structured geometry from engineering drawings.</p>
-          <p>I’m interested in industrial machine vision, particularly inspection and measurement systems that give operators evidence they can verify.</p>
-          <dl class="education"><dt>Carnegie Mellon University</dt><dd>M.S. in Mechanical Engineering (Research), expected May 2027</dd><dt>Rensselaer Polytechnic Institute</dt><dd>B.S. in Mechanical Engineering, May 2025</dd></dl>
-          <a class="button ink" href="assets/Qiushi_Wang_Resume.pdf">Open one-page résumé</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="shell footer-layout">
-      <div><p class="eyebrow">Contact</p><p class="footer-name">Qiushi Wang</p></div>
-      <div class="footer-links"><a href="mailto:qiushiwa@andrew.cmu.edu">Email</a><a href="https://www.linkedin.com/in/qwrpi/">LinkedIn</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Engineering work by Qiushi Wang in computer vision, measurement, laboratory instrumentation and real-time translation."><meta name="theme-color" content="#112c3a"><title>Engineering portfolio | Qiushi Wang</title>
+<link rel="icon" href="assets/fieldmark.svg" type="image/svg+xml"><link rel="stylesheet" href="fieldnotes.css"></head>
+<body id="top"><a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="index.html" aria-label="Qiushi Wang, home"><span class="mark" aria-hidden="true">Q</span> Qiushi Wang</a>
+<nav class="nav" aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="assets/Qiushi_Wang_Resume.pdf">Résumé<span aria-hidden="true"> ↗</span></a></nav></div></header>
+<main id="main"><section class="hero" aria-labelledby="name"><img class="hero-image" src="assets/portrait.jpg" alt="Qiushi Wang outdoors in a suit" width="896" height="1088" fetchpriority="high">
+<div class="wrap"><div class="hero-copy"><div class="eyebrow">Engineering portfolio &nbsp;/&nbsp; 2026</div><h1 id="name">Qiushi <br>Wang</h1>
+<p class="lead">I build instruments that let people inspect the image behind a measurement.</p><div class="actions"><a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="quiet" href="assets/Qiushi_Wang_Resume.pdf">One-page résumé</a></div></div></div></section>
+<section class="wrap intro" id="about" aria-labelledby="about-heading"><h2 id="about-heading" class="eyebrow">About me</h2><p>I’m Quincy, a mechanical engineering master’s student at Carnegie Mellon and the founder of Labro. In the lab, I study how to recover geometry from scanned drawings. At Labro, I build tools that help people check what a camera has counted.</p></section>
+<section class="wrap work" id="work" aria-labelledby="work-heading"><div class="sectionhead"><h2 id="work-heading">Selected work</h2><span class="eyebrow">Four case studies</span></div><article class="entry"><a class="preview part" href="projects/part-measurement.html" aria-label="View AutoMeasure case study"><img src="assets/part-measurement.png" alt="Inspection overlay marking the outline, reference edges and five hole centers of a flat part." loading="lazy"></a>
+<div class="detail"><span class="number">01 &nbsp;/&nbsp; Industrial metrology</span><h3><a href="projects/part-measurement.html">AutoMeasure</a></h3>
+<p>I built an inspection tool that shows technicians the edges and hole centers behind each dimension. Two reference blocks let me check how the calibration changed across the image.</p><a class="worklink" href="projects/part-measurement.html" aria-label="Read the AutoMeasure case study">Read case study &nbsp; →</a></div></article><article class="entry"><a class="preview circle" href="projects/circle-recovery.html" aria-label="View Circle recovery from engineering drawings case study"><img src="assets/circle-recovery.png" alt="A scanned drawing detail, its thin-line skeleton and a fitted circle shown side by side." loading="lazy"></a>
+<div class="detail"><span class="number">02 &nbsp;/&nbsp; Engineering drawing interpretation</span><h3><a href="projects/circle-recovery.html">Circle recovery from engineering drawings</a></h3>
+<p>I tested whether a broken arc really outlines a hole. On 150 annotated pages, the pixels around a proposed circle helped distinguish holes from crossing dimension lines.</p><a class="worklink" href="projects/circle-recovery.html" aria-label="Read the Circle recovery from engineering drawings case study">Read case study &nbsp; →</a></div></article><article class="entry"><a class="preview lab" href="projects/labro.html" aria-label="View Labro cell counter case study"><img src="assets/labro-counting.png" alt="Four synthetic microscope scenes with counted contours outlined in green, showing sparse, mixed-size, dense and blurred objects." loading="lazy"></a>
+<div class="detail"><span class="number">03 &nbsp;/&nbsp; Laboratory instrumentation</span><h3><a href="projects/labro.html">Labro cell counter</a></h3>
+<p>I led an eight-person team building a counter for use inside a biosafety cabinet. Its overlays let an operator see which cells the software counted together.</p><a class="worklink" href="projects/labro.html" aria-label="Read the Labro cell counter case study">Read case study &nbsp; →</a></div></article><article class="entry"><a class="preview device" href="projects/ooni.html" aria-label="View Ooni live translation case study"><span class="hardware-photo"><img src="assets/ooni-device.jpg" alt="Ooni prototype glasses with a display module mounted beside the lens." loading="lazy"></span></a>
+<div class="detail"><span class="number">04 &nbsp;/&nbsp; Speech systems and wearable interfaces</span><h3><a href="projects/ooni.html">Ooni live translation</a></h3>
+<p>I built a two-person Mandarin–English prototype that turns speech into captions and spoken translations. A browser replay let me test it across a full conversation.</p><a class="worklink" href="projects/ooni.html" aria-label="Read the Ooni live translation case study">Read case study &nbsp; →</a></div></article></section>
+<section class="extra" aria-labelledby="also"><div class="wrap"><div class="sectionhead"><h2 id="also">Other work</h2><span class="eyebrow">Research &amp; practice</span></div><details><summary>AutoResearchClaw · open-source contributor</summary><p>I contributed four merged pull requests to a research automation project with more than 15,000 GitHub stars as of December 2026. One change pauses refinement when a request times out, preserving the work from earlier steps. Another checks experiments that span multiple files. <a href="https://github.com/aiming-lab/AutoResearchClaw/pull/177">Timeout handling</a> · <a href="https://github.com/aiming-lab/AutoResearchClaw/pull/195">Multi-file validation</a>.</p></details><details><summary>InkWeave · graduate research</summary><p>After recovering geometry from a drawing, an engineer still needs to know which dimension belongs to which feature. I extended my drawing-analysis pipeline to pair arrows with their labels. Correct pairings rose from 45 of 50 to 50 of 50 on six fixed development drawings. A separate test set is needed to estimate how well that improvement generalizes.</p></details><details><summary>Yuanxu Technology · CTO</summary><p>I led development of OXV, a document translation system that preserves page layouts and uses optical character recognition to recover text in technical drawings. A cloud test delivered all 18 expected files across PDF, Word and PowerPoint. That check verified file delivery. It did not score translation quality.</p></details><details><summary>Circlo · CTO</summary><p>I launched a bilingual secondhand marketplace with consignment, inspection, messaging and checkout. I checked pickup tax quotes for all 25 Pittsburgh listings and tested the creation and cancellation of unpaid orders.</p></details><details><summary>Midea PortaSplit · structural design intern</summary><p>I designed outdoor-unit components and contributed to the indoor-unit hose design for a portable split air conditioner. To fit the outdoor assembly into its enclosure, I proposed integrating the fan frame and motor bracket.</p></details><details><summary>Research writing and peer review</summary><p>My manuscript on circle recovery in raster engineering drawings is under review at <em>Pattern Recognition</em>. I have also completed seven journal manuscript reviews and one conference review for EuroHaptics 2026.</p></details></div></section>
+<section class="closer wrap" aria-labelledby="resume"><div><h2 id="resume">Résumé</h2><p>Education, engineering experience and selected results on one page.</p></div><a class="button" href="assets/Qiushi_Wang_Resume.pdf">Open résumé <span aria-hidden="true">↗</span></a></section></main>
+<footer><div class="wrap"><span>Qiushi (Quincy) Wang</span><a href="mailto:quincy@labro.info">quincy@labro.info</a></div></footer></body></html>

@@ -1,89 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research lab staff spend time counting cells by hand, and counts can vary across operators. At Labro, our objective was to prototype a compact instrument that selects a focused image, produces a cell count, and shows the regions counted so staff can review the result.">
-  <meta name="theme-color" content="#16231d">
-  <title>Cell counting for lab workflows | Qiushi Wang</title>
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../study.css">
-</head>
-<body class="study-page">
-  <a class="skip" href="#study">Skip to content</a>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="wordmark" href="../index.html" aria-label="Qiushi Wang home"><span class="monogram" aria-hidden="true">QW</span> Qiushi Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="../index.html#work">All projects</a>
-        <a class="nav-resume" href="../assets/Qiushi_Wang_Resume.pdf">Résumé</a>
-      </nav>
-    </div>
-  </header>
-  <main id="study">
-    <article>
-      <header class="study-hero">
-        <div class="shell study-hero-inner">
-          <p class="eyebrow">Labro instrumentation</p>
-          <h1>Cell counting for lab workflows</h1>
-          <div class="study-intro-grid">
-            <section id="introduction" aria-labelledby="intro-label">
-              <h2 id="intro-label">Introduction</h2>
-              <p>Research lab staff spend time counting cells by hand, and counts can vary across operators. At Labro, our objective was to prototype a compact instrument that selects a focused image, produces a cell count, and shows the regions counted so staff can review the result.</p>
-            </section>
-            <dl class="study-role">
-              <dt>My role</dt>
-              <dd>Founder and technical lead</dd>
-              <dt>My focus</dt>
-              <dd>Counting software and performance validation</dd>
-            </dl>
-          </div>
-        </div>
-      </header>
-      <div class="shell">
-        <nav class="study-jump" aria-label="Case study sections">
-          <a href="#introduction">Introduction</a>
-          <a href="#design">Design</a>
-          <a href="#evaluation">Evaluation</a>
-          <a href="#conclusion">Conclusion</a>
-        </nav>
-        <div class="study-grid">
-          <div class="study-body">
-            <section id="design" aria-labelledby="design-label">
-              <h2 id="design-label">Design</h2>
-              <p>A count depends on both focus and object separation. The team’s motorized focus sweep captures a series of frames and uses a sharpness score to select a frame. I developed and tested the counting software and helped connect it to the imaging workflow.</p>
-<p>The counting stage thresholds the image and filters the resulting contours by size. The overlay shows the contours that contributed to the count, which lets a user inspect likely misses or merged cells.</p>
-            </section>
-            <section id="evaluation" aria-labelledby="evaluation-label">
-              <h2 id="evaluation-label">Evaluation</h2>
-              <p>Two sharpness measures selected the same frame in one archived 18-frame microscope sweep, one step from the manual reference. A separate internal benchmark compared a reconstruction of the counting baseline with known object counts in 16 synthetic scenes.</p>
-              <p>Mean absolute count error was 3.75 cells in sparse scenes, 17.25 in dense overlap, and 21 under blur. The comparison identified two conditions that deserve closer testing on real images.</p>
-            </section>
-            <section id="conclusion" aria-labelledby="conclusion-label">
-              <h2 id="conclusion-label">Conclusion</h2>
-              <p>The prototype gives staff a way to check the regions behind a count. Before relying on it for routine lab work, I would compare it with manual counts on real microscopy images and measure hands-on time in the intended workflow.</p>
-            </section>
-          </div>
-          <figure class="study-figure">
-            <a class="study-image" href="../assets/labro-counting.png" target="_blank" rel="noopener" aria-label="Open the full project image">
-              <img src="../assets/labro-counting.png" alt="Four synthetic microscopy scenes showing sparse cells, mixed sizes, dense overlap, and blur with contour overlays" width="1040" height="1040">
-            </a>
-            <figcaption>The green outlines mark contours included in the count. The sparse scene at top left returns a count of 27 with 28 known objects. The dense scene at bottom left returns 39 with 68 known objects. All four scenes are synthetic.</figcaption>
-          </figure>
-        </div>
-        <div class="study-bottom">
-          <a class="button ink" href="../index.html#work">All projects</a>
-          <a class="study-next" href="phoenix.html"><span>Next project</span>Vision for high-speed conveyors</a>
-        </div>
-      </div>
-    </article>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-layout">
-      <div><p class="eyebrow">Contact</p><p class="footer-name">Qiushi Wang</p></div>
-      <div class="footer-links"><a href="mailto:qiushiwa@andrew.cmu.edu">Email</a><a href="https://www.linkedin.com/in/qwrpi/">LinkedIn</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A microscope workflow that lets lab staff inspect which objects contributed to a count."><meta name="theme-color" content="#112c3a"><title>Labro cell counter | Qiushi Wang</title>
+<link rel="icon" href="../assets/fieldmark.svg" type="image/svg+xml"><link rel="stylesheet" href="../fieldnotes.css"></head>
+<body id="top"><a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="../index.html" aria-label="Qiushi Wang, home"><span class="mark" aria-hidden="true">Q</span> Qiushi Wang</a>
+<nav class="nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../assets/Qiushi_Wang_Resume.pdf">Résumé<span aria-hidden="true"> ↗</span></a></nav></div></header>
+<main id="main"><div class="casetop wrap"><a class="breadcrumb" href="../index.html#work">← Selected work</a><div class="eyebrow">Study 03 / 04 &nbsp; · &nbsp; Laboratory instrumentation</div><h1>Labro cell counter</h1><p class="dek">A microscope workflow that lets lab staff inspect which objects contributed to a count.</p></div>
+<div class="role"><div class="wrap"><span class="mini">My role</span><span>Founder and CEO, Labro Inc. · counting software and integration</span></div></div>
+<div class="casebody wrap"><article class="copy" aria-label="Project description"><section id="introduction"><h2>Introduction</h2><p>Counting cells by hand takes time, and two people can disagree about where one cell ends and another begins. At Labro, I set out to build a compact instrument for use in a biosafety cabinet that could find a focused frame, count the cells and show the operator exactly what it counted.</p></section><section id="design"><h2>Design</h2><p>Our team used a motorized focus sweep to capture several images of the same field. I developed and tested the counting software and helped integrate it with the imaging hardware and operator interface. The software filters contours by size and draws each accepted outline on the frame so the operator can inspect merged or missed cells.</p></section><section id="evaluation"><h2>Evaluation</h2><p>In one archived 18-frame microscope sweep, two sharpness measures chose the same frame, one focus step from the manual reference. In a separate test, we evaluated a reconstruction of the counting baseline on 16 synthetic scenes with known counts. Mean absolute error was 3.75 cells in sparse scenes, 17.25 with dense overlap and 21 under blur.</p></section><section id="conclusion"><h2>Conclusion</h2><p>The overlays showed where the software missed cells. In the dense example, several touching objects shared one outline. Before using the prototype for routine counts, I would compare it with independent manual counts on real samples and time the full cabinet workflow.</p></section></article><aside class="evidence" aria-label="Project evidence">
+<figure><a href="../assets/labro-counting.png" aria-label="Open full-size project figure"><img src="../assets/labro-counting.png" alt="Four synthetic microscope scenes with counted contours outlined in green, showing sparse, mixed-size, dense and blurred objects."></a><figcaption>The sparse example yields 27 counts for 28 known objects. In the dense example, the software finds 39 of 68. These are synthetic test scenes with known counts.</figcaption></figure>
+<div class="readout"><span class="eyebrow">From the evaluation</span><b>39 of 68</b><p>Objects counted in the dense synthetic scene at lower left. Touching objects can merge into a single outline.</p></div></aside></div>
+<div class="wrap"><nav class="next" aria-label="Case study navigation"><a href="../index.html#work">← All projects</a><a href="ooni.html">Next study · Ooni live translation →</a></nav></div></main>
+<footer><div class="wrap"><span>Qiushi (Quincy) Wang</span><a href="mailto:quincy@labro.info">quincy@labro.info</a></div></footer></body></html>

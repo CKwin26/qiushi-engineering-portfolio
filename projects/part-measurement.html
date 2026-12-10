@@ -1,89 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Quality technicians need dimensions they can verify before deciding whether a part meets tolerance. Manual checks can slow that decision, and a number on a screen gives little guidance when a fit is wrong. I built a camera-based prototype that measures planar parts and shows the edges and holes behind each result.">
-  <meta name="theme-color" content="#16231d">
-  <title>Camera-based part measurement | Qiushi Wang</title>
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../study.css">
-</head>
-<body class="study-page">
-  <a class="skip" href="#study">Skip to content</a>
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <a class="wordmark" href="../index.html" aria-label="Qiushi Wang home"><span class="monogram" aria-hidden="true">QW</span> Qiushi Wang</a>
-      <nav aria-label="Main navigation">
-        <a href="../index.html#work">All projects</a>
-        <a class="nav-resume" href="../assets/Qiushi_Wang_Resume.pdf">Résumé</a>
-      </nav>
-    </div>
-  </header>
-  <main id="study">
-    <article>
-      <header class="study-hero">
-        <div class="shell study-hero-inner">
-          <p class="eyebrow">Industrial machine vision</p>
-          <h1>Camera-based part measurement</h1>
-          <div class="study-intro-grid">
-            <section id="introduction" aria-labelledby="intro-label">
-              <h2 id="intro-label">Introduction</h2>
-              <p>Quality technicians need dimensions they can verify before deciding whether a part meets tolerance. Manual checks can slow that decision, and a number on a screen gives little guidance when a fit is wrong. I built a camera-based prototype that measures planar parts and shows the edges and holes behind each result.</p>
-            </section>
-            <dl class="study-role">
-              <dt>My role</dt>
-              <dd>Software lead</dd>
-              <dt>My focus</dt>
-              <dd>Measurement pipeline and operator interface</dd>
-            </dl>
-          </div>
-        </div>
-      </header>
-      <div class="shell">
-        <nav class="study-jump" aria-label="Case study sections">
-          <a href="#introduction">Introduction</a>
-          <a href="#design">Design</a>
-          <a href="#evaluation">Evaluation</a>
-          <a href="#conclusion">Conclusion</a>
-        </nav>
-        <div class="study-grid">
-          <div class="study-body">
-            <section id="design" aria-labelledby="design-label">
-              <h2 id="design-label">Design</h2>
-              <p>The prototype needed a stable scale and geometry that technicians could inspect. I led the software design, implemented camera calibration and contour fitting in OpenCV, and built the first operator interface. I worked with hardware engineers on lighting, lens choice, and stage design.</p>
-<p>The measurement API returns feature dimensions alongside an overlay of the fitted geometry. When a valid scale is missing, the prototype withholds millimeter values.</p>
-            </section>
-            <section id="evaluation" aria-labelledby="evaluation-label">
-              <h2 id="evaluation-label">Evaluation</h2>
-              <p>An internal benchmark compared the reported dimensions with known values on 12 synthetic images of brackets, slotted plates, and washers at a fixed scale of 2 pixels per millimeter. The prototype detected and classified all 12 parts in automatic mode. Mean absolute error across reported dimensions was 0.97 mm, and 64% of measurements were within 1 mm.</p>
-              <p>With the part class supplied, mean absolute error was 0.03 mm for hole-center spacing and 2.25 mm for slot length. That difference pointed to slot-edge fitting as an area for improvement.</p>
-            </section>
-            <section id="conclusion" aria-labelledby="conclusion-label">
-              <h2 id="conclusion-label">Conclusion</h2>
-              <p>The prototype makes each measurement traceable and shows which features need better fits. A repeatability study on independently measured physical parts, under varied lighting and camera placement, would establish whether the system meets production tolerances.</p>
-            </section>
-          </div>
-          <figure class="study-figure">
-            <a class="study-image" href="../assets/part-measurement.png" target="_blank" rel="noopener" aria-label="Open the full project image">
-              <img src="../assets/part-measurement.png" alt="A test part with the outline, datum references, and five hole centers marked" width="1280" height="900">
-            </a>
-            <figcaption>A separate alignment check shows how an overlay marks the part boundary and hole centers in pixel coordinates. The test part is derived from the <a href="https://github.com/FreeCAD/FreeCAD-library">FreeCAD Parts Library</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</figcaption>
-          </figure>
-        </div>
-        <div class="study-bottom">
-          <a class="button ink" href="../index.html#work">All projects</a>
-          <a class="study-next" href="circle-recovery.html"><span>Next project</span>Recovering circles from scanned drawings</a>
-        </div>
-      </div>
-    </article>
-  </main>
-  <footer class="footer">
-    <div class="shell footer-layout">
-      <div><p class="eyebrow">Contact</p><p class="footer-name">Qiushi Wang</p></div>
-      <div class="footer-links"><a href="mailto:qiushiwa@andrew.cmu.edu">Email</a><a href="https://www.linkedin.com/in/qwrpi/">LinkedIn</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An inspection tool that shows technicians the edges behind a measurement."><meta name="theme-color" content="#112c3a"><title>AutoMeasure | Qiushi Wang</title>
+<link rel="icon" href="../assets/fieldmark.svg" type="image/svg+xml"><link rel="stylesheet" href="../fieldnotes.css"></head>
+<body id="top"><a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="../index.html" aria-label="Qiushi Wang, home"><span class="mark" aria-hidden="true">Q</span> Qiushi Wang</a>
+<nav class="nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../assets/Qiushi_Wang_Resume.pdf">Résumé<span aria-hidden="true"> ↗</span></a></nav></div></header>
+<main id="main"><div class="casetop wrap"><a class="breadcrumb" href="../index.html#work">← Selected work</a><div class="eyebrow">Study 01 / 04 &nbsp; · &nbsp; Industrial metrology</div><h1>AutoMeasure</h1><p class="dek">An inspection tool that shows technicians the edges behind a measurement.</p></div>
+<div class="role"><div class="wrap"><span class="mini">My role</span><span>Software lead, AutoMeasure</span></div></div>
+<div class="casebody wrap"><article class="copy" aria-label="Project description"><section id="introduction"><h2>Introduction</h2><p>A quality technician deciding whether a part meets tolerance needs to know where the measurement was taken. My objective was to turn a camera image of a flat part into dimensions the technician could inspect and reproduce.</p></section><section id="design"><h2>Design</h2><p>I built the OpenCV calibration and contour-fitting pipeline and the first operator interface. I worked with hardware engineers on lighting, lens choice and the inspection stage. The interface overlays the fitted geometry on the image and withholds millimeter readings when it lacks a valid scale.</p></section><section id="evaluation"><h2>Evaluation</h2><p>I checked two sources of error separately. On 35 human-reviewed backlit images, the part masks averaged 0.965 on the Dice overlap score, where 1 means a perfect match. I also measured two reference blocks at three field positions, holding out one position at a time during calibration. Mean absolute error across the six block–position averages was 2.44 micrometers.</p></section><section id="conclusion"><h2>Conclusion</h2><p>The overlay lets a technician spot a poor fit before trusting its dimensions. The block test supports the calibration on those references. Establishing production tolerances will require repeated measurements on independently gauged parts with different shapes and finishes.</p></section></article><aside class="evidence" aria-label="Project evidence">
+<figure><a href="../assets/part-measurement.png" aria-label="Open full-size project figure"><img src="../assets/part-measurement.png" alt="Inspection overlay marking the outline, reference edges and five hole centers of a flat part."></a><figcaption>The outline and hole-center marks show what the software measured. This separate software alignment example uses a part derived from the <a href="https://github.com/FreeCAD/FreeCAD-library">FreeCAD Parts Library</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</figcaption></figure>
+<div class="readout"><span class="eyebrow">From the evaluation</span><b>2.44 μm</b><p>Mean absolute error across six block–position averages. This test covered two reference blocks at three positions.</p></div></aside></div>
+<div class="wrap"><nav class="next" aria-label="Case study navigation"><a href="../index.html#work">← All projects</a><a href="circle-recovery.html">Next study · Circle recovery from engineering drawings →</a></nav></div></main>
+<footer><div class="wrap"><span>Qiushi (Quincy) Wang</span><a href="mailto:quincy@labro.info">quincy@labro.info</a></div></footer></body></html>

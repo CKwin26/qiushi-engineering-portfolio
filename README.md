@@ -1,10 +1,11 @@
-# Qiushi Wang | Engineering Portfolio
+# Qiushi Wang | Engineering portfolio
 
-A static portfolio with six projects in machine vision, measurement, and engineering design. It includes four full case studies and a one-page résumé.
+Final portfolio, December 2026. Static HTML and CSS, published through GitHub Pages. Open index.html to view the four featured case studies and additional engineering work.
 
-Open `index.html` to preview locally. The site uses relative paths and can be served from the root of a GitHub Pages project repository without a build step.
+- [AutoMeasure](projects/part-measurement.html)
+- [Circle recovery from engineering drawings](projects/circle-recovery.html)
+- [Labro cell counter](projects/labro.html)
+- [Ooni live translation](projects/ooni.html)
+- [One-page résumé](assets/Qiushi_Wang_Resume.pdf)
 
-- [Camera-based part measurement](projects/part-measurement.html)
-- [Recovering circles from scanned drawings](projects/circle-recovery.html)
-- [Cell counting for lab workflows](projects/labro.html)
-- [Vision for high-speed conveyors](projects/phoenix.html)
+Case studies identify evaluation conditions and explain what the tests establish. The AutoMeasure figure credits the FreeCAD Parts Library on the project page.
